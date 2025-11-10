@@ -1,0 +1,14 @@
+﻿version: '3.8'
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    env_file:
+      - .env
+    ports:
+      - "1433:1433"
+  libapi:
+    build: ./src/LibraryService
+    ports:
+      - "5000:80"
+    depends_on:
+      - db

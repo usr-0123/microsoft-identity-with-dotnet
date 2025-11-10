@@ -1,0 +1,5 @@
+/bin
+/obj
+LibraryService.http
+LibraryService.csproj.user
+appsettings.Development.json
